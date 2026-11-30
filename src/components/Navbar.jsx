@@ -2,6 +2,8 @@ import { FaMoon, FaSun } from "react-icons/fa";
 import '../styles/Navbar.css';
 import { NavLink, useNavigate } from "react-router-dom";
 import { useTheme } from "../context/ThemeContext";
+import { toast } from "react-toastify";
+
 
 export default function Navbar(){
     const { theme, toggleTheme } = useTheme();
@@ -9,6 +11,7 @@ export default function Navbar(){
     const navigate = useNavigate();
     const logout = () => {
         localStorage.removeItem('user');
+        toast.success("Logout Successfully");
         navigate('/login');
     };
 
@@ -38,9 +41,9 @@ export default function Navbar(){
                     {theme === 'light' ? <FaMoon/> :<FaSun/> }
                 </button>
 
-                <a href="" className="links logout-btn" onClick={logout}>
+                <button href="" className="links logout-btn" onClick={logout}>
                     Logout
-                </a>
+                </button>
             </div>
 
             </div>

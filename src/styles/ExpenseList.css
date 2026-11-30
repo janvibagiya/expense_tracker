@@ -181,3 +181,34 @@
 .ExpenseList.dark tr:hover td{
     background-color: #4b5563;
 }
+
+/* Dark Theme - Category Dropdown */
+.ExpenseList.dark .list-search select {
+    background-color: #374151;
+    color: #ffffff;
+    border: 1px solid #7b9bff;
+}
+
+/* Dropdown options in dark theme */
+.ExpenseList.dark .list-search select option {
+    background-color: #374151;
+    color: #ffffff;
+}
+
+/* Search input in dark theme */
+.ExpenseList.dark .list-search input {
+    background-color: #374151;
+    color: #ffffff;
+    border: 1px solid #4b5563;
+}
+
+/* Search placeholder */
+.ExpenseList.dark .list-search input::placeholder {
+    color: #d1d5db;
+}
+
+/* Dropdown focus */
+.ExpenseList.dark .list-search select:focus {
+    border-color: #7b9bff;
+    box-shadow: 0 0 0 2px rgba(123, 155, 255, 0.2);
+}

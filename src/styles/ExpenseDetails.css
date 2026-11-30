@@ -70,3 +70,67 @@
     transform: translateY(-2px);
     box-shadow: 0 6px 15px rgba(90, 122, 205, 0.4);
 }
+
+/* Full page light theme */
+.expense-details:not(.dark) {
+    background-color: #f4f6f8;
+    color: #2b2a2a;
+    min-height: calc(100vh - 50px);
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 40px 15px;
+    box-sizing: border-box;
+}
+
+/* Full page dark theme */
+.expense-details.dark {
+    background-color: #1f2937 !important;
+    color: #ffffff;
+    min-height: calc(100vh - 50px);
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 40px 15px;
+    box-sizing: border-box;
+}
+
+/* Expense Details heading */
+.expense-details h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.expense-details.dark h1 {
+    color: #ffffff !important;
+}
+
+/* Center details card */
+.details-card {
+    max-width: 700px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+/* Dark card */
+.expense-details.dark .details-card {
+    background: linear-gradient(145deg, #374151, #1f2937);
+    color: #ffffff;
+    border-left: 6px solid #7b9bff;
+}
+
+/* Dark rows */
+.expense-details.dark .details-card p {
+    color: #f3f4f6;
+    border-bottom-color: #4b5563;
+}
+
+/* Dark labels */
+.expense-details.dark .details-card strong {
+    color: #93c5fd;
+}
+
+/* Dark values */
+.expense-details.dark .details-card span {
+    color: #ffffff;
+}

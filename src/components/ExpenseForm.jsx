@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { v4 as uuidv4 } from "uuid";
 import "../styles/ExpenseForm.css";
+import { toast } from "react-toastify";
 
 export default function ExpenseForm(){
 const navigate = useNavigate();
@@ -47,8 +48,9 @@ const handleSubmit=(e)=>{
     const expenses = JSON.parse(localStorage.getItem('expenses') || '[]');
     const newExpense = { ...formData, id: uuidv4()};
     localStorage.setItem('expenses', JSON.stringify([...expenses, newExpense]));
-    navigate("/");
-}
+    toast.success("Expenses Added Successfully");
+    navigate('/');
+};
     return (
         <div className="expenseform">
             <form onSubmit={handleSubmit}>

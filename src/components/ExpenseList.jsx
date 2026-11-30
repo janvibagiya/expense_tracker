@@ -4,6 +4,7 @@ import ConfirmationModal from "./ConfirmationModal";
 import EditModal from "./EditModal";
 import { useNavigate } from "react-router-dom";
 import { useTheme } from "../context/ThemeContext";
+import { toast } from "react-toastify";
 
 export default function ExpenseList() {
   const { theme } = useTheme();
@@ -51,7 +52,7 @@ export default function ExpenseList() {
     const updatedExpenses = expenses.filter((item) => item.id !== id);
 
     localStorage.setItem("expenses", JSON.stringify(updatedExpenses));
-
+    toast.success("Deleted Successfully");
     setExpenses(updatedExpenses);
     setDeleteExpense(null);
   };
@@ -156,9 +157,10 @@ export default function ExpenseList() {
       {deleteExpense !== null && (
         <ConfirmationModal
           title="Delete Expense"
-          message={"Are you sure you want to delete this expense "}
+          message="Are you sure you want to delete this expense?"
           confirmText="Delete"
-          cancleText="Cancle"
+          cancleText="Cancel"
+          theme={theme}
           onCancel={() => setDeleteExpense(null)}
           onConfirm={() => handleDelete(deleteExpense.id)}
         />

@@ -148,3 +148,30 @@
     color: #2b2a2a;
     font-weight: 600;
 }
+
+
+/* Dark theme category badge */
+.expense-items.dark .item-card-top span {
+  background-color: #4b5563;
+  color: #f3f4f6;
+}
+
+/* Dark theme loading message */
+.expense-items.dark .items-message {
+  color: #ffffff;
+}
+
+/* Dark theme pagination disabled button */
+.expense-items.dark .pagination button:disabled {
+  background-color: #4b5563;
+  color: #d1d5db;
+}
+
+/* Smooth theme change */
+.expense-items,
+.item-card,
+.pagination button {
+  transition: background-color 0.3s, color 0.3s;
+}
+
+

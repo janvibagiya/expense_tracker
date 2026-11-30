@@ -4,14 +4,15 @@ function ConfirmationModal({
   title = "Confirm Action",
   message,
   confirmText = "Confirm",
-  cancleText = "Cancle",
+  cancleText = "Cancel",
   onConfirm,
   onCancel,
+  theme = "light",
 }) {
   return (
-    <div className="confirmation-overlay" onClick={onCancel}>
+    <div className={`confirmation-overlay ${theme}`} onClick={onCancel}>
       <div
-        className="confirmation-modal"
+        className={`confirmation-modal ${theme}`}
         role="dialog"
         aria-modal="true"
         aria-labelledby="confirmation-title"
@@ -21,17 +22,21 @@ function ConfirmationModal({
         <p>{message}</p>
 
         <div className="confirmation-buttons">
-          <button type="button" className="confirmation-cancle"
-            onClick={onCancel}>
+          <button
+            type="button"
+            className="confirmation-cancle"
+            onClick={onCancel}
+          >
             {cancleText}
-            
-          </button>
-          <button type="button" className="confirmation-delete"
-            onClick={onConfirm}>
-            {confirmText}
-            
           </button>
 
+          <button
+            type="button"
+            className="confirmation-delete"
+            onClick={onConfirm}
+          >
+            {confirmText}
+          </button>
         </div>
       </div>
     </div>

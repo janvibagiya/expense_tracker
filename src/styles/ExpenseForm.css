@@ -87,3 +87,112 @@
 {
     color: red;
 }
+
+
+
+/* Dark Theme - Full Add Expense Page */
+.add-expense-page.dark {
+    background-color: #1f2937;
+    min-height: 100vh;
+    color: #ffffff;
+}
+
+/* Dark Form Card */
+.add-expense-page.dark .expenseform {
+    background-color: #374151;
+    color: #ffffff;
+    border: 1px solid #4b5563;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
+}
+
+/* Form Heading */
+.add-expense-page.dark .expenseform h1 {
+    color: #ffffff;
+}
+
+/* Labels */
+.add-expense-page.dark .expenseform label {
+    color: #ffffff;
+}
+
+/* Input Fields */
+.add-expense-page.dark .expenseform input,
+.add-expense-page.dark .expenseform select {
+    background-color: #1f2937;
+    color: #ffffff;
+    border: 1px solid #6b7280;
+}
+
+/* Placeholder */
+.add-expense-page.dark .expenseform input::placeholder {
+    color: #d1d5db;
+}
+
+/* Date field */
+.add-expense-page.dark .expenseform input[type="date"] {
+    color-scheme: dark;
+}
+
+/* Dropdown options */
+.add-expense-page.dark .expenseform select option {
+    background-color: #374151;
+    color: #ffffff;
+}
+
+
+/* Add Expense Page */
+.add-expense-page {
+    display: flow-root;
+    min-height: calc(100vh - 97px);
+    background-color: #f4f6f8;
+    color: #2b2a2a;
+    transition: background-color 0.3s ease;
+}
+
+/* Dark page background */
+.add-expense-page.dark {
+    background-color: #1f2937;
+    color: #ffffff;
+}
+
+/* Dark form card */
+.add-expense-page.dark .expenseform {
+    background-color: #374151;
+    color: #ffffff;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
+}
+
+/* Form heading */
+.add-expense-page.dark .expenseform h1 {
+    color: #ffffff;
+}
+
+/* Inputs and select */
+.add-expense-page.dark .expenseform input,
+.add-expense-page.dark .expenseform select {
+    background-color: #1f2937;
+    color: #ffffff;
+    border: 1px solid #566174;
+}
+
+/* Input placeholder */
+.add-expense-page.dark .expenseform input::placeholder {
+    color: #cbd5e1;
+}
+
+/* Dark date picker */
+.add-expense-page.dark .expenseform input[type="date"] {
+    color-scheme: dark;
+}
+
+/* Labels */
+.add-expense-page.dark .expenseform label {
+    color: #ffffff;
+}
+
+/* Dropdown options */
+.add-expense-page.dark .expenseform select option {
+    background-color: #374151;
+    color: #ffffff;
+}
+
