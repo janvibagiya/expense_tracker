@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import "../styles/ExpenseItemsPage.css";
 import { useTheme } from "../context/ThemeContext";
+import { FaPlus, FaXmark } from "react-icons/fa6";
 
 const API_URL = "https://dummyjson.com/products";
 const ITEMS_PER_PAGE = 6;
@@ -47,9 +48,96 @@ export default function ExpenseItemsPage() {
   return (
     <main className={`expense-items ${theme}`}>
       <header className="items-header">
-        <h1>Expense Items</h1>
+        <div className="items-heading">
+          <h1>Expense Items</h1>
         <span>Browse items and their prices from the API.</span>
+        </div>
+        <button className="add-item-button"
+        aria-label="Add expense item"
+        >
+          <FaPlus aria-hidden="true"/>
+            <span>Add item</span>
+        </button>
       </header>
+      
+      <div className="item-form-overlay">
+        <section className="item-form-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="item-form-title"
+        >
+        
+        <div className="item-form-heading">
+          <div>
+            <span className="item-form-eyebrow"> NEW ENTRY</span>
+            <h2 id="item-form-totle">Add expense item</h2>
+            <p>Enter the details for the item you want to track.</p>
+          </div>
+          <button className="close-item-form"
+          aria-label="Close form"
+          >
+            <FaXmark aria-hidden="true"/>
+          </button>
+        </div>
+
+        <form className="item-form">
+          <label htmlFor="item-amount">Amount</label>
+          <div className="amount-input">
+            <span aria-hidden="true">$</span>
+            <input
+            id="item-amount"
+            name="amount"
+            type="number"
+            min="0"
+            step="0.01"
+            placeholder="0.00" />
+          </div>
+
+          <label htmlFor="item-type">Type</label>
+          <select id="item-type" name="type" defaultValue="">
+            <option value="" disabled>
+              Select a type
+            </option>
+            <option value="food">Food</option>
+            <option value="shopping">Shopping</option>
+            <option value="Transportation">Transportation</option>
+            <option value="utilities">Utilities</option>
+            <option value="other">Other</option>
+          </select>
+
+          <label htmlFor="item-title">Title</label>
+          <input
+            id="item-title"
+            name="title"
+            type="text"
+            placeholder="e.g. weekly groceries"
+          />
+
+          <label htmlFor="item-description">Description</label>
+          <textarea
+            id="item-description"
+            name="description"
+            rows="4"
+            placeholder="Add a few details about this expense..."
+          />
+
+          <div className="item-form-actions">
+            <button 
+              type="button"
+              className="cancle-item-button"
+            >
+              Cancle
+            </button>
+            <button type="button" className="save-item-button">
+              Save item
+            </button>
+          </div>
+
+        </form>
+
+        </section>
+
+      </div>
 
       {loading && <p className="items-message">Loading items...</p>}
 
