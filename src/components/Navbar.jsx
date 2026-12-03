@@ -41,7 +41,7 @@ export default function Navbar(){
                     {theme === 'light' ? <FaMoon/> :<FaSun/> }
                 </button>
 
-                <button href="" className="links logout-btn" onClick={logout}>
+                <button className="links logout-btn" onClick={logout}>
                     Logout
                 </button>
             </div>
